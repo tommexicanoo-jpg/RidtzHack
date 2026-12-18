@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "ridtzhack",
+  "version": "1.0.0",
+  "name": "RIDTZHACK",
+  "description": "Cliente cute y rosita (versión pobre de Meteor) ♥",
+  "authors": ["Ridtz"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.ridtz.hack.RidtzHack"] },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
